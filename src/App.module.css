@@ -1,22 +1,60 @@
+html {
+  scroll-behavior: smooth;
+  min-height:100%;/* make sure it is at least as tall as the viewport */
+  position:relative;
+}
+
+.App {
+  justify-items: center;  
+}
+
+body {
+  height: 100%;
+}
 
 .whiteStyle {
-  min-height: 700px;
-  padding: 20px 300px;
-  display: flex;
-  justify-content: center;
+  display: block;
+  text-align: center;
   background-color: white;
   color: black;
+  padding: 0% 0% 5% 0%;
 }
 
 .blackStyle {
-  min-height: 700px;
-  padding: 20px 300px;
-  display: flex;
-  justify-content: center;
+  display: block;
+  text-align: center;
   background-color: black;
   color: white;
+  padding: 0% 0% 5% 0%;
 }
 
-html {
-  scroll-behavior: smooth;
+.arrowDownDiv {
+  display: inline-flex;
+  justify-content: center;
+}
+
+.whiteStyle a.arrowDown {
+  color: black;
+  width: 50px;
+  position: absolute;
+}
+
+.whiteStyle a.arrowDown:hover {
+  border: solid;  
+  border-color: black;
+  border-width: 2px;
+  border-radius: 15%;
+}
+
+.blackStyle a.arrowDown {
+  color: white;
+  width: 50px;
+  position: absolute;
+}
+
+.blackStyle a.arrowDown:hover {
+  border: solid;
+  border-color: white;
+  border-radius: 15%;
+  border-width: 2px;
 }

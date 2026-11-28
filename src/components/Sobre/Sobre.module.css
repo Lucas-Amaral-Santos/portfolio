@@ -1,0 +1,21 @@
+.sobre {
+    position: relative;
+}
+
+.foto {
+    border-radius: 100%;
+    border: 1px;
+    border-style: solid;
+}
+
+.fotoDiv {
+    width: 100%;
+}
+
+.tituloDiv {
+    width: 100%;
+}
+
+.titulo {
+    display: block;
+}

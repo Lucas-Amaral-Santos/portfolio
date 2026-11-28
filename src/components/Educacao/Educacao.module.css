@@ -1,0 +1,39 @@
+.container {
+    display: grid;
+    grid-template-columns: 50% 50%;
+    padding: 0% 10%;
+}
+
+.card {
+    margin: 2%;
+    background-color: white;
+    border-style: solid;
+    border: 1px;
+    border-radius: 20px;
+    height: auto;
+    color: black;
+    padding: 30px;
+}
+
+@media screen and (min-width: 900px) {
+    .foto {
+        width: 25%;
+    }    
+}
+
+@media screen and (max-width: 900px) {
+    .foto {
+        width: 50%;
+    }    
+}
+
+
+.fotoDiv {
+    margin: 2% auto;
+}
+
+span {
+    width: 100%;
+    display: inline-block;
+    text-align: center;
+}
