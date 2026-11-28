@@ -34,6 +34,45 @@ import cLang from '../../img/design/logos-c.svg';
 
 const EMAIL = 'amarallucas@id.uff.br';
 
+const EXPERIENCE = [
+  { role: 'Software Developer', org: 'AFR — rehabilitation institution', when: '2022 – present',
+    what: 'Healthcare systems in Django and Flask (electronic medical records, records archive, medical department app) for an organization with 7,000 patients in treatment.' },
+  { role: 'Security Analyst Intern', org: 'PrimeUp', when: '2022',
+    what: 'Integrated data from Petrobras offshore platforms into the IBM QRadar SIEM through its API, in a Scrum team.' },
+  { role: 'Data Engineer', org: 'Fiocruz', when: '2021 – 2022',
+    what: 'ETL pipelines on Azure and AWS merging two research laboratories and a maternity hospital into one searchable database.' },
+  { role: 'React Native Developer', org: 'LMDC Lab, UFF · Petrobras partnership', when: '2020 – 2021',
+    what: 'Features for Nipce, a mobile application built for Petrobras.' },
+  { role: 'Support & Systems Analyst', org: 'Prognum', when: '2019 – 2021',
+    what: 'Fixed defects in mortgage-financing software used by banks and automated regression tests with Selenium.' },
+];
+
+const EDUCATION = [
+  { role: 'PhD in Computer Science', org: 'Universidade Federal Fluminense (UFF)', when: '2026 – present',
+    what: 'Algorithms and Optimization: quantum algorithms and distributed quantum computing.' },
+  { role: 'MSc in Computer Science', org: 'Universidade Federal Fluminense (UFF)', when: '2023 – 2025',
+    what: 'Dissertation: Efficient Simulation of Sparse Hamiltonians and Application to Quantum Linear System Solving. CNPq scholarship.' },
+  { role: 'BSc in Computer Science', org: 'Universidade Federal Fluminense (UFF)', when: '2018 – 2022',
+    what: 'Capstone: electronic medical-record system for AFR (Django, PostgreSQL).' },
+];
+
+function Timeline({ items }) {
+  return (
+    <ol className={s.tl}>
+      {items.map((i) => (
+        <li key={i.role + i.when}>
+          <div className={s.tlHead}>
+            <h4>{i.role}</h4>
+            <span className={s.tlWhen}>{i.when}</span>
+          </div>
+          <p className={s.tlOrg}>{i.org}</p>
+          <p className={s.tlWhat}>{i.what}</p>
+        </li>
+      ))}
+    </ol>
+  );
+}
+
 function Logos({ items, row }) {
   return (
     <div className={row ? s.logosRow : s.logos}>
@@ -156,6 +195,23 @@ function Home() {
               <span className={s.more}>See project →</span>
             </a>
           ))}
+        </div>
+      </section>
+
+      <section id="experience" className={s.experience}>
+        <h2 className={s.sectionTitle}>Experience &amp; Education</h2>
+        <div className={s.expGrid}>
+          <div>
+            <h3 className={s.expTitle}>Professional experience</h3>
+            <Timeline items={EXPERIENCE} />
+          </div>
+          <div>
+            <h3 className={s.expTitle}>Education</h3>
+            <Timeline items={EDUCATION} />
+          </div>
+        </div>
+        <div className={s.cvWrap}>
+          <a href={`${process.env.PUBLIC_URL}/Lucas_Amaral_CV_EN.pdf`} target="_blank" rel="noreferrer" className={s.cvButton}>Download full CV (PDF)</a>
         </div>
       </section>
 
