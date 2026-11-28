@@ -8,11 +8,10 @@
 
 .nav {
   display: flex;
-  gap: 7px;
+  gap: 56px;
 }
 
 .nav a {
-  width: 183px;
   text-align: center;
   font-family: 'Inknut Antiqua', serif;
   font-size: 20px;
@@ -24,5 +23,6 @@
 
 @media (max-width: 600px) {
   .header { height: 100px; }
-  .nav a { width: auto; padding: 0 12px; font-size: 16px; }
+  .nav { flex-wrap: wrap; justify-content: center; gap: 4px 0; }
+  .nav a { width: auto; padding: 0 10px; font-size: 14px; }
 }

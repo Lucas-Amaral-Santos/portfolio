@@ -110,122 +110,132 @@ function Home() {
   return (
     <main className={s.home}>
       {/* Right-hand timeline with section shortcuts */}
-      <nav className={s.timeline} aria-label="Section shortcuts">
+      <div className={s.timeline} aria-hidden="true">
         <span className={s.dot} />
+        <span className={s.dot} />
+      </div>
+
+      <div className={s.band}>
+        <section id="home" className={s.hero}>
+          <div className={s.photoWrap}>
+            <img src={curly} alt="" className={s.curly} aria-hidden="true" />
+            <img src={foto} alt="Lucas Amaral" className={s.photo} />
+          </div>
+          <div className={s.welcome}>
+            <img src={code} alt="" className={s.code} aria-hidden="true" />
+            <h1>Welcome to my site!</h1>
+            <p className={s.name}>My name is <b>Lucas Amaral.</b></p>
+            <div className={s.bio}>
+              <p>Computer Scientist from Universidade Federal Fluminense (UFF), with an MSc in quantum computing and now a PhD student in Algorithms and Optimization.</p>
+              <p>Also a full-stack developer since 2019. In 2022 I started building a medical record system for a rehabilitation institution. Nowadays, I develop systems for healthcare, research and data engineering.</p>
+              <p>I always choose to work with respect and communication to deliver quality products!</p>
+            </div>
+            <img src={cursor} alt="" className={s.cursor} aria-hidden="true" />
+          </div>
+        </section>
+        <a href="#work" className={s.pill}>Work</a>
+      </div>
+
+      <div className={s.band}>
+        <section id="work" className={s.work}>
+          <h2 className={s.workTitle}>I usually do this kind of work... check it out!</h2>
+          <div className={s.workGrid}>
+            <div className={s.workItem}>
+              <img src={webApps} alt="" className={s.bigIcon} />
+              <div>
+                <h3>Web Applications</h3>
+                <Logos items={[[django, 'Django'], [python, 'Python'], [mysql, 'MySQL'], [postgresql, 'PostgreSQL'], [angular, 'Angular'], [laravel, 'Laravel'], [react, 'React'], [php, 'PHP'], [aws, 'AWS']]} />
+              </div>
+            </div>
+
+            <div className={s.box}>
+              <a href="#/projeto/sag-afr" className={s.boxItem}><img src={medicalRecords} alt="" /><span>Medical records system</span></a>
+              <a href="https://github.com/Lucas-Amaral-Santos/blog-website-twitter" target="_blank" rel="noreferrer" className={s.boxItem}><img src={blogClones} alt="" /><span>Blog clones</span></a>
+              <div className={s.boxItem}><img src={ecommerce} alt="" /><span>Ecommerce systems</span></div>
+              <div className={s.boxItem}><img src={mediaServices} alt="" /><span>Media services</span></div>
+            </div>
+
+            <div className={s.workItem}>
+              <img src={mobileApps} alt="" className={s.bigIcon} />
+              <div>
+                <h3>Mobile Applications</h3>
+                <Logos row items={[[react, 'React Native'], [mysql, 'MySQL'], [mongodb, 'MongoDB'], [aws, 'AWS']]} />
+              </div>
+            </div>
+
+            <div className={s.workItem}>
+              <img src={desktopPrograms} alt="" className={s.bigIcon} />
+              <div>
+                <h3>Desktop programs</h3>
+                <Logos row items={[[react, 'React'], [javascript, 'JavaScript'], [postgresql, 'PostgreSQL'], [mysql, 'MySQL']]} />
+              </div>
+            </div>
+
+            <div className={s.workItem}>
+              <img src={games} alt="" className={s.gamesIcon} />
+              <div>
+                <h3>Games</h3>
+                <Logos row items={[[java, 'Java'], [cLang, 'C']]} />
+                <p className={s.gameLinks}>
+                  <a href="#/projeto/bug">BUG</a> · <a href="#/projeto/oglof">Oglof's Revenge</a>
+                </p>
+              </div>
+            </div>
+          </div>
+        </section>
         <a href="#projects" className={s.pill}>Projects</a>
-        <a href="#home" className={s.pill}>Home</a>
+      </div>
+
+      <div className={s.band}>
+        <section id="projects" className={s.projects}>
+          <h2 className={s.sectionTitle}>Projects</h2>
+          <div className={s.projectGrid}>
+            {projetos.map((p) => (
+              <a key={p.slug} href={`#/projeto/${p.slug}`} className={s.projectCard}>
+                <h3>{p.titulo}</h3>
+                <p>{p.subtitulo}</p>
+                <span className={s.more}>See project →</span>
+              </a>
+            ))}
+          </div>
+        </section>
+        <a href="#experience" className={s.pill}>Experience</a>
+      </div>
+
+      <div className={s.band}>
+        <section id="experience" className={s.experience}>
+          <h2 className={s.sectionTitle}>Experience &amp; Education</h2>
+          <div className={s.expGrid}>
+            <div>
+              <h3 className={s.expTitle}>Professional experience</h3>
+              <Timeline items={EXPERIENCE} />
+            </div>
+            <div>
+              <h3 className={s.expTitle}>Education</h3>
+              <Timeline items={EDUCATION} />
+            </div>
+          </div>
+          <div className={s.cvWrap}>
+            <a href={`${process.env.PUBLIC_URL}/Lucas_Amaral_CV_EN.pdf`} target="_blank" rel="noreferrer" className={s.cvButton}>Download full CV (PDF)</a>
+          </div>
+        </section>
         <a href="#contact" className={s.pill}>Contact</a>
-        <a href="#projects" className={s.pill}>Projects</a>
-        <a href="#home" className={s.pill}>Home</a>
-        <span className={s.dot} />
-      </nav>
+      </div>
 
-      <section id="home" className={s.hero}>
-        <div className={s.photoWrap}>
-          <img src={curly} alt="" className={s.curly} aria-hidden="true" />
-          <img src={foto} alt="Lucas Amaral" className={s.photo} />
-        </div>
-        <div className={s.welcome}>
-          <img src={code} alt="" className={s.code} aria-hidden="true" />
-          <h1>Welcome to my site!</h1>
-          <p className={s.name}>My name is <b>Lucas Amaral.</b></p>
-          <div className={s.bio}>
-            <p>Computer Scientist from Universidade Federal Fluminense (UFF), with an MSc in quantum computing and now a PhD student in Algorithms and Optimization.</p>
-            <p>Also a full-stack developer since 2019. In 2022 I started building a medical record system for a rehabilitation institution. Nowadays, I develop systems for healthcare, research and data engineering.</p>
-            <p>I always choose to work with respect and communication to deliver quality products!</p>
+      <div className={s.band}>
+        <section id="contact" className={s.contact}>
+          <img src={envelope} alt="" className={s.envelope} aria-hidden="true" />
+          <img src={phone} alt="" className={s.phone} aria-hidden="true" />
+          <div className={s.contactInner}>
+            <h2 className={s.contactTitle}>Hey there...<br />Get in touch!</h2>
+            <ContactForm />
+            <p className={s.altLinks}>
+              <a href={`mailto:${EMAIL}`}>{EMAIL}</a> · <a href="https://www.linkedin.com/in/lucas-amaral-076375164" target="_blank" rel="noreferrer">LinkedIn</a> · <a href="https://github.com/Lucas-Amaral-Santos" target="_blank" rel="noreferrer">GitHub</a> · <a href={`${process.env.PUBLIC_URL}/Lucas_Amaral_CV_EN.pdf`} target="_blank" rel="noreferrer">CV (PDF)</a>
+            </p>
           </div>
-          <img src={cursor} alt="" className={s.cursor} aria-hidden="true" />
-        </div>
-      </section>
-
-      <section id="work" className={s.work}>
-        <h2 className={s.workTitle}>I usually do this kind of work... check it out!</h2>
-        <div className={s.workGrid}>
-          <div className={s.workItem}>
-            <img src={webApps} alt="" className={s.bigIcon} />
-            <div>
-              <h3>Web Applications</h3>
-              <Logos items={[[django, 'Django'], [python, 'Python'], [mysql, 'MySQL'], [postgresql, 'PostgreSQL'], [angular, 'Angular'], [laravel, 'Laravel'], [react, 'React'], [php, 'PHP'], [aws, 'AWS']]} />
-            </div>
-          </div>
-
-          <div className={s.box}>
-            <a href="#/projeto/sag-afr" className={s.boxItem}><img src={medicalRecords} alt="" /><span>Medical records system</span></a>
-            <a href="https://github.com/Lucas-Amaral-Santos/blog-website-twitter" target="_blank" rel="noreferrer" className={s.boxItem}><img src={blogClones} alt="" /><span>Blog clones</span></a>
-            <div className={s.boxItem}><img src={ecommerce} alt="" /><span>Ecommerce systems</span></div>
-            <div className={s.boxItem}><img src={mediaServices} alt="" /><span>Media services</span></div>
-          </div>
-
-          <div className={s.workItem}>
-            <img src={mobileApps} alt="" className={s.bigIcon} />
-            <div>
-              <h3>Mobile Applications</h3>
-              <Logos row items={[[react, 'React Native'], [mysql, 'MySQL'], [mongodb, 'MongoDB'], [aws, 'AWS']]} />
-            </div>
-          </div>
-
-          <div className={s.workItem}>
-            <img src={desktopPrograms} alt="" className={s.bigIcon} />
-            <div>
-              <h3>Desktop programs</h3>
-              <Logos row items={[[react, 'React'], [javascript, 'JavaScript'], [postgresql, 'PostgreSQL'], [mysql, 'MySQL']]} />
-            </div>
-          </div>
-
-          <div className={s.workItem}>
-            <img src={games} alt="" className={s.gamesIcon} />
-            <div>
-              <h3>Games</h3>
-              <Logos row items={[[java, 'Java'], [cLang, 'C']]} />
-              <p className={s.gameLinks}>
-                <a href="#/projeto/bug">BUG</a> · <a href="#/projeto/oglof">Oglof's Revenge</a>
-              </p>
-            </div>
-          </div>
-        </div>
-      </section>
-
-      <section id="projects" className={s.projects}>
-        <h2 className={s.sectionTitle}>Projects</h2>
-        <div className={s.projectGrid}>
-          {projetos.map((p) => (
-            <a key={p.slug} href={`#/projeto/${p.slug}`} className={s.projectCard}>
-              <h3>{p.titulo}</h3>
-              <p>{p.subtitulo}</p>
-              <span className={s.more}>See project →</span>
-            </a>
-          ))}
-        </div>
-      </section>
-
-      <section id="experience" className={s.experience}>
-        <h2 className={s.sectionTitle}>Experience &amp; Education</h2>
-        <div className={s.expGrid}>
-          <div>
-            <h3 className={s.expTitle}>Professional experience</h3>
-            <Timeline items={EXPERIENCE} />
-          </div>
-          <div>
-            <h3 className={s.expTitle}>Education</h3>
-            <Timeline items={EDUCATION} />
-          </div>
-        </div>
-        <div className={s.cvWrap}>
-          <a href={`${process.env.PUBLIC_URL}/Lucas_Amaral_CV_EN.pdf`} target="_blank" rel="noreferrer" className={s.cvButton}>Download full CV (PDF)</a>
-        </div>
-      </section>
-
-      <section id="contact" className={s.contact}>
-        <img src={envelope} alt="" className={s.envelope} aria-hidden="true" />
-        <img src={phone} alt="" className={s.phone} aria-hidden="true" />
-        <div className={s.contactInner}>
-          <h2 className={s.contactTitle}>Hey there...<br />Get in touch!</h2>
-          <ContactForm />
-          <p className={s.altLinks}>
-            <a href={`mailto:${EMAIL}`}>{EMAIL}</a> · <a href="https://www.linkedin.com/in/lucas-amaral-076375164" target="_blank" rel="noreferrer">LinkedIn</a> · <a href="https://github.com/Lucas-Amaral-Santos" target="_blank" rel="noreferrer">GitHub</a> · <a href={`${process.env.PUBLIC_URL}/Lucas_Amaral_CV_EN.pdf`} target="_blank" rel="noreferrer">CV (PDF)</a>
-          </p>
-        </div>
-      </section>
+        </section>
+        <a href="#home" className={s.pill}>Top ↑</a>
+      </div>
     </main>
   );
 }
