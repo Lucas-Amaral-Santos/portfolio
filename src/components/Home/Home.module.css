@@ -188,6 +188,12 @@
 
 .bigIcon { flex: none; }
 
+.gamesIcon { flex: none; width: 126px; height: auto; }
+
+.gameLinks { margin: 10px 0 0; font-family: 'Imprima', sans-serif; font-size: 16px; }
+
+.gameLinks a { color: #fff; white-space: nowrap; }
+
 .workItem h3 {
   font-family: 'Imprima', sans-serif;
   font-weight: 400;

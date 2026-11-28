@@ -77,7 +77,7 @@ function ProjetoPagina({ slug }) {
           <h2>{projeto.figma.length ? 'More images' : 'Images'}</h2>
           <div className={estilo.galeria}>
             {projeto.imagens.map((img) => (
-              <figure key={img.legenda}>
+              <figure key={img.legenda} className={`${img.escuro ? estilo.escuro : ''} ${img.largo ? estilo.largo : ''}`}>
                 <a href={img.src} target="_blank" rel="noreferrer">
                   <img src={img.src} alt={img.legenda} />
                 </a>

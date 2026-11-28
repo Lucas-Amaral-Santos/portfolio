@@ -3,6 +3,13 @@ import hhlTrotter from '../img/projetos/hhl_trotter_strang.png';
 import hhlFidelity from '../img/projetos/hhl_fidelity.png';
 import hhlComparacao from '../img/projetos/hhl_comparacao.png';
 import sgpgDiagrama from '../img/projetos/sgpg_diagrama.jpg';
+import bugGameover from '../img/projetos/bug_gameover.jpg';
+import bugCenario from '../img/projetos/bug_cenario.jpg';
+import bugSysadm from '../img/projetos/bug_sysadm.png';
+import bugBug from '../img/projetos/bug_bug.png';
+import oglofNinja from '../img/projetos/oglof_ninja.png';
+import oglofCapangas from '../img/projetos/oglof_capangas.png';
+import oglofChefao from '../img/projetos/oglof_chefao.png';
 
 // Each project page shows one Figma frame per entry in "figma".
 // Use the prototype share link (Share → Copy link). The Figma file must allow
@@ -120,6 +127,53 @@ const projetos = [
     figma: [],
     imagens: [],
     links: [{ texto: 'Code on GitHub', url: 'https://github.com/Lucas-Amaral-Santos/battleship_mip' }],
+  },
+  {
+    slug: 'bug',
+    titulo: 'BUG — Arcade Game in Java',
+    subtitulo: 'Squash the bugs before they crash the server',
+    resumo:
+      'An arcade game built for the object-oriented programming course at UFF. You are the system administrator at the top of the screen, dropping apples on bugs that crawl up toward your server.',
+    problema:
+      'Build a complete game around OOP concepts: classes for each game object, inheritance from a sprite base class, encapsulation and a clear game loop.',
+    solucao: [
+      'Game loop with timed bug spawns, collision between falling apples and bugs, and a HUD with kills and lives.',
+      'Difficulty that grows as you lose lives: hits can fail (30% chance), bugs teleport sideways, and finally clone themselves.',
+      'Sprite classes (Sysadm, Bug, Shot) extending the JPlay Sprite class, with frame animation and gravity for the apples.',
+      'Game over as a Windows-style blue screen with a shutdown sound and the final kill count.',
+    ],
+    stack: ['Java', 'JPlay', 'NetBeans', 'OOP'],
+    figma: [],
+    imagens: [
+      { src: bugCenario, legenda: 'Game background' },
+      { src: bugGameover, legenda: 'Game over screen' },
+      { src: bugSysadm, legenda: 'Sysadmin sprite sheet (walking and shooting)', escuro: true, largo: true },
+      { src: bugBug, legenda: 'Bug sprite sheet', escuro: true },
+    ],
+    links: [{ texto: 'Code on GitHub', url: 'https://github.com/Lucas-Amaral-Santos/Jogo-BUG-Java-' }],
+  },
+  {
+    slug: 'oglof',
+    titulo: "Oglof's Revenge — Ninja Game in C",
+    subtitulo: 'A 2D side-scrolling action game with Allegro',
+    resumo:
+      'A ninja action game written in C with the Allegro 4 library: a comic-style story intro, two playable characters, shurikens, levels, a boss fight and a saved ranking.',
+    problema:
+      'Build a real-time game in plain C: fixed-rate game loop, physics, animation, collision detection, memory management for enemies and file I/O, without a game engine.',
+    solucao: [
+      'Fixed 60 ticks-per-second game loop driven by an Allegro timer interrupt.',
+      'Pixel-perfect collision: bounding boxes first, then a pixel scan of the overlap that ignores the magenta transparency colour.',
+      'Gravity for the player, enemies and shurikens; energy costs for walking and jumping; XP and level-ups that make enemies stronger.',
+      'Two characters with different HP and energy trade-offs, enemy waves allocated dynamically, a boss, and a ranking saved to a text file.',
+    ],
+    stack: ['C', 'Allegro 4', 'Code::Blocks', 'MinGW'],
+    figma: [],
+    imagens: [
+      { src: oglofNinja, legenda: 'Player ninja animation frames', escuro: true, largo: true },
+      { src: oglofCapangas, legenda: 'Henchmen', escuro: true },
+      { src: oglofChefao, legenda: 'Boss', escuro: true },
+    ],
+    links: [{ texto: 'Code on GitHub', url: 'https://github.com/Lucas-Amaral-Santos/Oglof-jogoC-' }],
   },
 ];
 

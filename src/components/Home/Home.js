@@ -16,6 +16,7 @@ import medicalRecords from '../../img/design/medical-records.png';
 import ecommerce from '../../img/design/ecommerce.png';
 import blogClones from '../../img/design/blog-clones.png';
 import mediaServices from '../../img/design/media-services.png';
+import games from '../../img/design/games.svg';
 
 import django from '../../img/design/logos-django-icon.svg';
 import python from '../../img/design/logos-python.svg';
@@ -28,6 +29,8 @@ import php from '../../img/design/logos-php.svg';
 import aws from '../../img/design/logos-aws.svg';
 import mongodb from '../../img/design/logos-mongodb-icon.svg';
 import javascript from '../../img/design/logos-javascript.svg';
+import java from '../../img/design/logos-java.svg';
+import cLang from '../../img/design/logos-c.svg';
 
 const EMAIL = 'amarallucas@id.uff.br';
 
@@ -127,6 +130,17 @@ function Home() {
             <div>
               <h3>Desktop programs</h3>
               <Logos row items={[[react, 'React'], [javascript, 'JavaScript'], [postgresql, 'PostgreSQL'], [mysql, 'MySQL']]} />
+            </div>
+          </div>
+
+          <div className={s.workItem}>
+            <img src={games} alt="" className={s.gamesIcon} />
+            <div>
+              <h3>Games</h3>
+              <Logos row items={[[java, 'Java'], [cLang, 'C']]} />
+              <p className={s.gameLinks}>
+                <a href="#/projeto/bug">BUG</a> · <a href="#/projeto/oglof">Oglof's Revenge</a>
+              </p>
             </div>
           </div>
         </div>

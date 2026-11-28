@@ -120,6 +120,11 @@
 
 .galeria figcaption { font-size: 15px; color: #333; margin-top: 8px; text-align: center; }
 
+.galeria figure.escuro { background: #2a2a2a; border-color: #555; }
+.galeria figure.escuro figcaption { color: #cfcfcf; }
+.galeria figure.escuro img { image-rendering: pixelated; }
+.galeria figure.largo { grid-column: 1 / -1; }
+
 .botao {
   display: inline-block;
   background: #3c803e;
