@@ -4,7 +4,7 @@
   position: relative;
   background: #000;
   color: #fff;
-  overflow: hidden;
+  overflow: clip; /* clip (not hidden) so position: sticky keeps working */
   padding: 0 0 120px;
 }
 
@@ -52,12 +52,24 @@
 
 .band > section { margin-top: 0 !important; }
 
+/* The "next" button rides the timeline at the bottom of the screen while its section
+   is in view, and comes to rest at the end of the section. */
+.nextWrap {
+  position: sticky;
+  bottom: 24px;
+  height: 63px;
+  margin-top: -87px;
+  display: flex;
+  justify-content: flex-end;
+  padding-right: 123px;
+  z-index: 5;
+  pointer-events: none;
+}
+
 .pill {
-  position: absolute;
-  right: 123px;
+  pointer-events: auto;
   transform: translateX(50%);
-  bottom: 28px;
-  z-index: 3;
+  white-space: nowrap;
   min-width: 125px;
   padding: 0 14px;
   height: 63px;
@@ -506,7 +518,7 @@ a.boxItem:hover span { text-decoration: underline; }
 
 /* ---------- Smaller screens ---------- */
 @media (max-width: 1100px) {
-  .timeline, .pill { display: none; }
+  .timeline, .nextWrap { display: none; }
   .band { padding: 24px 0 64px; }
   .hero { grid-template-columns: 1fr; padding-right: 0; }
   .photoWrap { height: 520px; max-width: 560px; margin: 24px auto 0; width: 100%; }

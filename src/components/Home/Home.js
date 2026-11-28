@@ -133,7 +133,9 @@ function Home() {
             <img src={cursor} alt="" className={s.cursor} aria-hidden="true" />
           </div>
         </section>
-        <a href="#work" className={s.pill}>Work</a>
+        <div className={s.nextWrap}>
+          <a href="#work" className={s.pill}>Work ↓</a>
+        </div>
       </div>
 
       <div className={s.band}>
@@ -183,7 +185,9 @@ function Home() {
             </div>
           </div>
         </section>
-        <a href="#projects" className={s.pill}>Projects</a>
+        <div className={s.nextWrap}>
+          <a href="#projects" className={s.pill}>Projects ↓</a>
+        </div>
       </div>
 
       <div className={s.band}>
@@ -199,7 +203,9 @@ function Home() {
             ))}
           </div>
         </section>
-        <a href="#experience" className={s.pill}>Experience</a>
+        <div className={s.nextWrap}>
+          <a href="#experience" className={s.pill}>Experience ↓</a>
+        </div>
       </div>
 
       <div className={s.band}>
@@ -219,7 +225,9 @@ function Home() {
             <a href={`${process.env.PUBLIC_URL}/Lucas_Amaral_CV_EN.pdf`} target="_blank" rel="noreferrer" className={s.cvButton}>Download full CV (PDF)</a>
           </div>
         </section>
-        <a href="#contact" className={s.pill}>Contact</a>
+        <div className={s.nextWrap}>
+          <a href="#contact" className={s.pill}>Contact ↓</a>
+        </div>
       </div>
 
       <div className={s.band}>
@@ -234,7 +242,9 @@ function Home() {
             </p>
           </div>
         </section>
-        <a href="#home" className={s.pill}>Top ↑</a>
+        <div className={s.nextWrap}>
+          <a href="#home" className={s.pill}>Top ↑</a>
+        </div>
       </div>
     </main>
   );
