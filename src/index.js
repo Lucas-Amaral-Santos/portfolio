@@ -1,5 +1,8 @@
 import React from 'react';
 import ReactDOM from 'react-dom';
+import '@fontsource/inknut-antiqua/400';
+import '@fontsource/inknut-antiqua/700';
+import '@fontsource/imprima/400';
 import './index.css';
 import App from './App';
 import {I18nextProvider} from "react-i18next";

@@ -1,8 +1,20 @@
 .footer {
-    min-height: 100px;
-    background-color: rgb(0, 0, 0);
-    color: white;
-    display: flex;
-    justify-content: center;
-    align-items: center;
+  background: #3d3d3d;
+  height: 174px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.footer p {
+  margin: 0;
+  font-family: 'Inknut Antiqua', serif;
+  font-size: 32px;
+  color: #fff;
+  text-align: center;
+}
+
+@media (max-width: 600px) {
+  .footer { height: 110px; }
+  .footer p { font-size: 22px; }
 }

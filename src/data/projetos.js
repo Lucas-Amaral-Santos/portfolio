@@ -1,127 +1,125 @@
-import { faUserGraduate, faHospital, faChartLine, faFlask, faChessBoard } from '@fortawesome/fontawesome-free-solid';
-
 import ruidoR2 from '../img/projetos/ruido_r2.png';
 import hhlTrotter from '../img/projetos/hhl_trotter_strang.png';
 import hhlFidelity from '../img/projetos/hhl_fidelity.png';
 import hhlComparacao from '../img/projetos/hhl_comparacao.png';
 import sgpgDiagrama from '../img/projetos/sgpg_diagrama.jpg';
 
-// Para mostrar um frame do Figma numa página, cole o link de compartilhamento
-// do arquivo ou protótipo no campo "figma" (ex.: https://www.figma.com/design/... ou /proto/...).
-// Deixe "" para não exibir o frame.
+// Each project page shows one Figma frame per entry in "figma".
+// Use the prototype share link (Share → Copy link). The Figma file must allow
+// "anyone with the link can view", otherwise visitors see an empty frame.
 
 const projetos = [
   {
     slug: 'sgpg',
-    icone: faUserGraduate,
     titulo: 'SGPG',
-    subtitulo: 'Sistema de Gestão da Pós-Graduação em Ciências Médicas (UFF)',
+    subtitulo: "Graduate program management system for UFF's Medical Sciences program",
     resumo:
-      'Sistema web que centraliza a vida acadêmica da Pós-Graduação em Ciências Médicas da UFF: alunos, professores, disciplinas, matrículas, colegiado, eventos e relatórios.',
+      "Web system that centralizes the academic life of UFF's graduate program in Medical Sciences: students, professors, courses, enrollments, committees, events and reports.",
     problema:
-      'A secretaria controlava alunos, bolsas, prazos e bancas em planilhas e documentos soltos, o que tornava lento responder a relatórios e acompanhar cada aluno.',
+      'The office tracked students, scholarships, deadlines and thesis committees in scattered spreadsheets and documents, which made reports slow and follow-up hard.',
     solucao: [
-      'Cadastro completo de alunos e professores, com formação, titulação, vínculo de trabalho e bolsa.',
-      'Fluxo acadêmico: inscrição em disciplinas, matrícula, probatório, afastamentos, trabalho final e diploma.',
-      'Módulos de colegiado e eventos, e geração de relatórios em PDF.',
-      'Publicado na Vercel com banco PostgreSQL.',
+      'Full records for students and professors, including education, degrees, employment and scholarships.',
+      'Academic workflow: course registration, enrollment, probation, leaves of absence, final thesis and diploma.',
+      'Committee and event modules, and PDF report generation.',
+      'Deployed on Vercel with a PostgreSQL database.',
     ],
     stack: ['Python', 'Django', 'PostgreSQL', 'ReportLab', 'Bootstrap', 'Vercel'],
-    figma: '',
-    imagens: [{ src: sgpgDiagrama, legenda: 'Diagrama de classes do domínio' }],
+    figma: [
+      { titulo: 'SGPG screens', url: 'https://www.figma.com/proto/iAl2l2mpdTj64cca8QNDt9?node-id=0-1' },
+    ],
+    imagens: [{ src: sgpgDiagrama, legenda: 'Domain class diagram' }],
     links: [],
-    nota: 'Repositório privado. Demonstração sob pedido.',
+    nota: 'Private repository. Demo available on request.',
   },
   {
     slug: 'sag-afr',
-    icone: faHospital,
-    titulo: 'SAG-AFR e Prontuário Eletrônico',
-    subtitulo: 'Sistemas internos da Associação Fluminense de Reabilitação (AFR)',
+    titulo: 'SAG-AFR & Electronic Medical Records',
+    subtitulo: 'Internal systems for AFR, a rehabilitation institution',
     resumo:
-      'Conjunto de sistemas que uso e mantenho na AFR, organização de saúde com cerca de 100 funcionários e 7 mil pacientes em tratamento.',
+      'Systems I build and maintain at AFR, a healthcare organization with about 100 employees and 7,000 patients in treatment.',
     problema:
-      'Prontuários, empréstimos de pastas físicas, avaliações e relatórios eram controlados à mão, com risco de perda e pouca visibilidade para a gestão.',
+      'Patient records, loans of physical record folders, assessments and reports were handled by hand, with risk of loss and little visibility for management.',
     solucao: [
-      'Prontuário eletrônico (meu TCC): pacientes, profissionais, setores, avaliações clínicas e relatórios.',
-      'SAG-AFR: plataforma modular em Django, com apps reutilizáveis de usuários, funcionários e setores.',
-      'Módulo de Arquivo: controle de empréstimo e devolução de prontuários físicos, no estilo de uma biblioteca.',
-      'Aplicação do departamento médico (Flask + MySQL), publicada como serviço no Windows Server (Waitress + NSSM), com testes de ponta a ponta em Selenium.',
+      'Electronic medical record (my BSc capstone): patients, professionals, departments, clinical assessments and reports.',
+      'SAG-AFR: a modular Django platform with reusable user, staff and department apps.',
+      'Archive module: tracks check-out and return of physical patient files, library-style.',
+      'Medical department app (Flask + MySQL) running as a Windows Server service (Waitress + NSSM), with Selenium end-to-end tests.',
     ],
     stack: ['Python', 'Django', 'Flask', 'SQLAlchemy', 'PostgreSQL', 'MySQL', 'Selenium', 'Windows Server'],
-    figma: '',
+    figma: [
+      { titulo: 'Electronic medical record', url: 'https://www.figma.com/proto/um8VeOBGfVKtRAE0TV8Qjk?node-id=0-1' },
+      { titulo: 'SAG-AFR — Archive module', url: 'https://www.figma.com/proto/EvpVLScsdjPe7wzWjnEtRD?node-id=0-1' },
+    ],
     imagens: [],
     links: [],
-    nota: 'Repositórios privados. Demonstração sob pedido.',
+    nota: 'Private repositories. Demo available on request.',
   },
   {
     slug: 'ruido-quantico',
-    icone: faChartLine,
-    titulo: 'Estimativa de Ruído Quântico com Machine Learning',
-    subtitulo: 'Prever o erro de um circuito antes de rodá-lo no hardware da IBM',
+    titulo: 'Quantum Noise Estimation with ML',
+    subtitulo: "Predicting a circuit's error before running it on IBM quantum hardware",
     resumo:
-      'Base de 1.893 circuitos executados em 11 backends da IBM e redes neurais que preveem o erro total e a fidelidade de Hellinger só a partir de características do circuito e do hardware.',
+      'A dataset of 1,893 circuits run on 11 IBM backends, and neural networks that predict total error and Hellinger fidelity from circuit and hardware features alone.',
     problema:
-      'Rodar em hardware quântico real custa tempo de fila e créditos. Saber antes se um backend vai corromper demais o resultado evita execuções desperdiçadas.',
+      'Running on real quantum hardware costs queue time and credits. Knowing in advance whether a backend will corrupt the result too much avoids wasted runs.',
     solucao: [
-      'Geração do dataset: circuitos aleatórios de 3 a 9 qubits, rodados sem ruído e com o ruído de cada backend.',
-      'Features de circuito (qubits, profundidade, portas CX/Z, medições) e de hardware (T1, T2, erro de leitura, porta nativa).',
-      'Comparação entre SLP e MLPs com validação cruzada 5×3 (15 folds).',
-      'Uso do modelo para aceitar ou recusar um backend real via Qiskit Runtime, por limiar de erro ou fidelidade.',
+      "Dataset generation: random circuits with 3 to 9 qubits, run noise-free and with each backend's noise model.",
+      'Circuit features (qubits, depth, CX/Z gates, measurements) and hardware features (T1, T2, readout error, native gate).',
+      'Comparison of SLP and MLPs with 5×3 repeated cross-validation (15 folds).',
+      'The model accepts or rejects a real backend through Qiskit Runtime, by error or fidelity threshold.',
     ],
     resultados: [
-      'MLP (32, 16, 8): R² = 0,86 para o erro total e 0,84 para a fidelidade de Hellinger.',
-      'Baseline linear (SLP): R² = 0,66 e 0,75.',
+      'MLP (32, 16, 8): R² = 0.86 for total error and 0.84 for Hellinger fidelity.',
+      'Linear baseline (SLP): R² = 0.66 and 0.75.',
     ],
     stack: ['Python', 'Qiskit', 'Qiskit Runtime', 'scikit-learn', 'pandas', 'NumPy', 'Matplotlib'],
-    figma: '',
-    imagens: [{ src: ruidoR2, legenda: 'R² por arquitetura (média ± desvio em 15 folds)' }],
-    links: [{ texto: 'Código no GitHub', url: 'https://github.com/Lucas-Amaral-Santos/noise_estimation' }],
+    figma: [],
+    imagens: [{ src: ruidoR2, legenda: 'R² by architecture (mean ± std over 15 folds)' }],
+    links: [{ texto: 'Code on GitHub', url: 'https://github.com/Lucas-Amaral-Santos/noise_estimation' }],
   },
   {
     slug: 'hhl',
-    icone: faFlask,
-    titulo: 'Simulação de Hamiltonianos Esparsos + HHL',
-    subtitulo: 'Resolver sistemas lineares Ax = b em computador quântico',
+    titulo: 'Sparse Hamiltonian Simulation + HHL',
+    subtitulo: 'Solving linear systems Ax = b on a quantum computer',
     resumo:
-      'Implementação explícita da simulação de Hamiltonianos esparsos e seu uso dentro do algoritmo HHL. Base da minha dissertação de mestrado e de um artigo em revisão na Springer Nature.',
+      'An explicit implementation of sparse Hamiltonian simulation and its use inside the HHL algorithm. The basis of my MSc dissertation and of a paper under review at Springer Nature.',
     problema:
-      'O HHL promete ganho exponencial, mas depende de simular e^{-iHt} de forma eficiente. Muitos trabalhos tratam essa etapa como caixa-preta.',
+      'HHL promises an exponential speedup, but it depends on simulating e^{-iHt} efficiently. Many works treat this step as a black box.',
     solucao: [
-      'Geração de matrizes d-esparsas simétricas positivas definidas, em dois regimes de condicionamento.',
-      'Decomposição de H em termos 1-esparsos por coloração de arestas.',
-      'Oráculos de permutação e rotações controladas para cada termo, combinados por Trotter (1ª ordem) e Strang (2ª ordem).',
-      'Uso da evolução simulada dentro do HHL e comparação com a evolução exata, por fidelidade; validação no processador ibm_fez da IBM.',
+      'Generation of d-sparse symmetric positive-definite matrices in two conditioning regimes.',
+      'Decomposition of H into 1-sparse terms by edge colouring.',
+      'Permutation oracles and controlled rotations for each term, combined with Trotter (1st order) and Strang (2nd order) splitting.',
+      "The simulated evolution runs inside HHL and is compared with the exact one by fidelity; validated on IBM's ibm_fez processor.",
     ],
     stack: ['Python', 'Qiskit', 'Qiskit Aer', 'NumPy', 'SciPy', 'Matplotlib'],
-    figma: '',
+    figma: [],
     imagens: [
-      { src: hhlTrotter, legenda: 'Erro de Trotter vs Strang conforme o número de passos (N = 8)' },
-      { src: hhlFidelity, legenda: 'Fidelidade da saída do HHL vs número de passos' },
-      { src: hhlComparacao, legenda: 'HHL com evolução exata vs HHL com a evolução simulada' },
+      { src: hhlTrotter, legenda: 'Trotter vs Strang error as the number of steps grows (N = 8)' },
+      { src: hhlFidelity, legenda: 'HHL output fidelity vs number of steps' },
+      { src: hhlComparacao, legenda: 'HHL with exact evolution vs HHL with the simulated evolution' },
     ],
-    links: [{ texto: 'Código no GitHub', url: 'https://github.com/Lucas-Amaral-Santos/hamiltonian_simulation' }],
+    links: [{ texto: 'Code on GitHub', url: 'https://github.com/Lucas-Amaral-Santos/hamiltonian_simulation' }],
   },
   {
     slug: 'batalha-naval',
-    icone: faChessBoard,
-    titulo: 'Batalha Naval com Programação Inteira',
-    subtitulo: 'Duas formulações MIP para o quebra-cabeça Battleship',
+    titulo: 'Battleship Puzzle as Integer Programming',
+    subtitulo: 'Two MIP formulations for the Battleship puzzle',
     resumo:
-      'Implementação em Python das formulações por célula e por navio de Meuffels & den Hertog (2010), comparadas com os solvers Gurobi e CBC.',
+      'Python implementation of the cell-based and ship-based formulations by Meuffels & den Hertog (2010), benchmarked with the Gurobi and CBC solvers.',
     problema:
-      'O quebra-cabeça tem contagens por linha e coluna, pistas e a regra de que navios não se tocam. Como a formulação muda o tempo de solução?',
+      'The puzzle has row and column counts, clues, and the rule that ships cannot touch. How much does the formulation change solve time?',
     solucao: [
-      'Modelo por célula: uma variável binária por célula e tipo de segmento.',
-      'Modelo por navio: uma variável binária por posição e orientação possíveis de cada navio.',
-      'Execução nas duas instâncias do artigo (15 × 10 e 30 × 20) com Gurobi e CBC.',
+      'Cell-based model: one binary variable per cell and segment type.',
+      'Ship-based model: one binary variable per possible position and orientation of each ship.',
+      "Runs on the paper's two instances (15 × 10 and 30 × 20) with Gurobi and CBC.",
     ],
     resultados: [
-      'Instância 30 × 20: o modelo por navio resolveu em 15,9 s (Gurobi) e 78 s (CBC); o modelo por célula levou 7.410 s no CBC.',
+      '30 × 20 instance: the ship-based model solved in 15.9 s (Gurobi) and 78 s (CBC); the cell-based model took 7,410 s on CBC.',
     ],
     stack: ['Python', 'Python-MIP', 'Gurobi', 'CBC'],
-    figma: '',
+    figma: [],
     imagens: [],
-    links: [{ texto: 'Código no GitHub', url: 'https://github.com/Lucas-Amaral-Santos/battleship_mip' }],
+    links: [{ texto: 'Code on GitHub', url: 'https://github.com/Lucas-Amaral-Santos/battleship_mip' }],
   },
 ];
 

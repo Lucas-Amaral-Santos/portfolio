@@ -1,0 +1,411 @@
+/* Values follow the Figma "Portfolio / Desktop - 1" frame (1440 px wide). */
+
+.home {
+  position: relative;
+  background: #000;
+  color: #fff;
+  overflow: hidden;
+  padding: 0 0 120px;
+}
+
+/* ---------- Right-hand timeline ---------- */
+.timeline {
+  position: absolute;
+  top: 0;
+  bottom: 90px;
+  right: 61px;
+  width: 125px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: space-between;
+  z-index: 3;
+}
+
+.timeline::before {
+  content: '';
+  position: absolute;
+  top: 20px;
+  bottom: 20px;
+  left: 50%;
+  width: 14px;
+  transform: translateX(-50%);
+  background: #fff;
+  border-radius: 7px;
+  z-index: -1;
+}
+
+.dot {
+  width: 75px;
+  height: 75px;
+  border-radius: 50%;
+  background: #fff;
+}
+
+.pill {
+  width: 125px;
+  height: 63px;
+  box-sizing: border-box;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: #000;
+  border: 5px solid #fff;
+  border-radius: 10px;
+  color: #fff;
+  text-decoration: none;
+  font-family: 'Inknut Antiqua', serif;
+  font-size: 20px;
+}
+
+.pill:hover { background: #fff; color: #000; }
+
+/* ---------- Hero ---------- */
+.hero {
+  position: relative;
+  max-width: 1440px;
+  min-height: 680px;
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: 560px 1fr;
+  padding-right: 220px;
+  box-sizing: border-box;
+}
+
+.photoWrap {
+  position: relative;
+  height: 680px;
+}
+
+.curly {
+  position: absolute;
+  width: 690px;
+  height: auto;
+  left: -42px;
+  top: -40px;
+  transform: rotate(-4deg);
+  z-index: 0;
+}
+
+.photo {
+  position: absolute;
+  width: 293px;
+  height: 393px;
+  left: 173px;
+  top: 92px;
+  z-index: 1;
+}
+
+.welcome {
+  position: relative;
+  padding: 0 40px 0 80px;
+  max-width: 596px;
+}
+
+.welcome h1 {
+  position: relative;
+  z-index: 1;
+  font-family: 'Inknut Antiqua', serif;
+  font-weight: 400;
+  font-size: 32px;
+  line-height: 1.3;
+  text-align: center;
+  margin: 80px 0 8px;
+}
+
+.name {
+  position: relative;
+  z-index: 1;
+  font-family: 'Inknut Antiqua', serif;
+  font-size: 20px;
+  text-align: center;
+  margin: 0 0 40px;
+}
+
+.name b { font-weight: 700; }
+
+.bio {
+  position: relative;
+  z-index: 1;
+  font-family: 'Imprima', sans-serif;
+  font-size: 20px;
+}
+
+.bio p { margin: 0 0 24px; }
+
+.code {
+  position: absolute;
+  width: 353px;
+  height: auto;
+  right: -260px;
+  top: -40px;
+  transform: rotate(-24deg);
+  z-index: 0;
+}
+
+.cursor {
+  position: absolute;
+  width: 148px;
+  height: auto;
+  right: -110px;
+  bottom: -60px;
+  transform: rotate(-5deg);
+  z-index: 0;
+}
+
+/* ---------- Work ---------- */
+.work {
+  position: relative;
+  z-index: 1;
+  max-width: 1244px;
+  margin: 120px auto 0;
+  padding: 0 200px 0 98px;
+  box-sizing: border-box;
+}
+
+.workTitle {
+  line-height: 1.3;
+  white-space: nowrap;
+  font-family: 'Inknut Antiqua', serif;
+  font-weight: 400;
+  font-size: 40px;
+  text-align: center;
+  margin: 0 0 40px;
+}
+
+.workGrid {
+  display: grid;
+  grid-template-columns: minmax(300px, 1fr) minmax(560px, 648px);
+  gap: 40px 40px;
+  align-items: center;
+}
+
+.workItem {
+  display: flex;
+  align-items: center;
+  gap: 32px;
+}
+
+.bigIcon { flex: none; }
+
+.workItem h3 {
+  font-family: 'Imprima', sans-serif;
+  font-weight: 400;
+  font-size: 20px;
+  margin: 0 0 12px;
+}
+
+.logos {
+  display: grid;
+  grid-template-columns: repeat(3, 44px);
+  gap: 10px 12px;
+  align-items: center;
+}
+
+.logos img { max-width: 40px; max-height: 26px; justify-self: center; }
+
+.logosRow { display: flex; gap: 14px; align-items: center; }
+
+.logosRow img { max-width: 40px; max-height: 26px; }
+
+.box {
+  border: 1px solid #fff;
+  border-radius: 10px;
+  padding: 36px 28px;
+  display: grid;
+  grid-template-columns: 1.2fr 1fr;
+  gap: 24px 20px;
+}
+
+.boxItem {
+  display: flex;
+  align-items: center;
+  gap: 18px;
+  color: #fff;
+  text-decoration: none;
+  font-family: 'Imprima', sans-serif;
+  font-size: 20px;
+}
+
+.boxItem img { width: 63px; height: 63px; flex: none; }
+
+a.boxItem:hover span { text-decoration: underline; }
+
+/* ---------- Projects ---------- */
+.projects {
+  position: relative;
+  z-index: 1;
+  max-width: 1244px;
+  margin: 120px auto 0;
+  padding: 0 220px 0 98px;
+  box-sizing: border-box;
+}
+
+.sectionTitle {
+  font-family: 'Inknut Antiqua', serif;
+  font-weight: 400;
+  font-size: 40px;
+  text-align: center;
+  margin: 0 0 32px;
+}
+
+.projectGrid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+  gap: 24px;
+}
+
+.projectCard {
+  display: flex;
+  flex-direction: column;
+  border: 1px solid #fff;
+  border-radius: 10px;
+  padding: 24px;
+  color: #fff;
+  text-decoration: none;
+  transition: background 0.15s ease, color 0.15s ease;
+}
+
+.projectCard h3 {
+  font-family: 'Inknut Antiqua', serif;
+  font-weight: 400;
+  font-size: 20px;
+  margin: 0 0 8px;
+  line-height: 1.4;
+}
+
+.projectCard p {
+  font-family: 'Imprima', sans-serif;
+  font-size: 16px;
+  color: #cfcfcf;
+  margin: 0 0 16px;
+  flex: 1;
+}
+
+.more { font-family: 'Imprima', sans-serif; font-size: 16px; }
+
+.projectCard:hover { background: #fff; color: #000; }
+.projectCard:hover p { color: #333; }
+
+/* ---------- Contact ---------- */
+.contact {
+  position: relative;
+  max-width: 1440px;
+  min-height: 900px;
+  margin: 120px auto 0;
+}
+
+.envelope {
+  position: absolute;
+  width: 272px;
+  height: auto;
+  left: 633px;
+  top: -30px;
+  transform: rotate(-11deg);
+  z-index: 0;
+}
+
+.phone {
+  position: absolute;
+  width: 519px;
+  height: auto;
+  left: 582px;
+  top: 250px;
+  transform: rotate(-100deg);
+  z-index: 0;
+}
+
+.contactInner {
+  position: relative;
+  z-index: 1;
+  margin-left: 358px;
+  max-width: 489px;
+}
+
+.contactTitle {
+  font-family: 'Inknut Antiqua', serif;
+  font-weight: 400;
+  font-size: 32px;
+  line-height: 2.2;
+  margin: 0 0 40px;
+}
+
+.form {
+  display: grid;
+  grid-template-columns: 80px 1fr;
+  gap: 8px 0;
+  align-items: center;
+  font-family: 'Imprima', sans-serif;
+  font-size: 14px;
+}
+
+.form input,
+.form textarea {
+  background: #d9d9d9;
+  border: none;
+  border-radius: 10px;
+  font-family: 'Imprima', sans-serif;
+  font-size: 14px;
+  color: #000;
+  padding: 4px 10px;
+}
+
+.form input { height: 25px; box-sizing: border-box; }
+
+.form textarea { height: 207px; resize: vertical; margin-top: 4px; }
+
+.full { grid-column: 1 / -1; }
+
+.send {
+  grid-column: 1 / -1;
+  justify-self: end;
+  margin-top: 16px;
+  margin-right: 39px;
+  width: 63px;
+  height: 35px;
+  background: #3c803e;
+  border: none;
+  border-radius: 10px;
+  color: #fff;
+  font-family: 'Imprima', sans-serif;
+  font-size: 14px;
+  cursor: pointer;
+}
+
+.send:hover { background: #4a9a4d; }
+
+.altLinks {
+  margin-top: 32px;
+  font-family: 'Imprima', sans-serif;
+  font-size: 16px;
+}
+
+.altLinks a { color: #fff; }
+
+/* ---------- Smaller screens ---------- */
+@media (max-width: 1100px) {
+  .timeline { display: none; }
+  .hero { grid-template-columns: 1fr; padding-right: 0; }
+  .photoWrap { height: 520px; max-width: 560px; margin: 24px auto 0; width: 100%; }
+  .curly { width: 520px; left: 0; top: 0; }
+  .photo { left: 50%; transform: translateX(-50%); top: 40px; }
+  .welcome { padding: 0 24px; margin: 0 auto; }
+  .welcome h1 { margin-top: 0; }
+  .code, .cursor { display: none; }
+  .work, .projects { padding: 0 24px; }
+  .workGrid { grid-template-columns: 1fr; }
+  .workTitle { white-space: normal; }
+  .box { grid-template-columns: 1fr; }
+  .envelope { left: auto; right: 5%; }
+  .phone { left: auto; right: -10%; opacity: 0.6; }
+  .contactInner { margin: 0 24px; }
+}
+
+@media (max-width: 560px) {
+  .workTitle, .sectionTitle { font-size: 28px; }
+  .curly { width: 100%; }
+  .photo { width: 220px; height: auto; top: 60px; }
+  .photoWrap { height: 420px; }
+  .welcome h1 { font-size: 28px; }
+  .bio { font-size: 18px; }
+}

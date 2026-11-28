@@ -1,39 +1,47 @@
+/* Dark theme matching the Figma portfolio: black background, Inknut Antiqua headings,
+   Imprima body text, white 1px borders with 10px radius. */
+
 .pagina {
-  max-width: 920px;
+  max-width: 1000px;
   margin: 0 auto;
-  padding: 32px 24px 64px;
-  color: #1c232b;
-  text-align: left;
+  padding: 24px 24px 96px;
+  color: #fff;
+  font-family: 'Imprima', sans-serif;
+  font-size: 18px;
 }
 
 .voltar {
-  display: inline-flex;
-  align-items: center;
-  gap: 8px;
-  color: darkslategray;
+  display: inline-block;
+  color: #fff;
   text-decoration: none;
-  font-weight: 600;
+  font-family: 'Inknut Antiqua', serif;
+  font-size: 16px;
+  border: 3px solid #fff;
+  border-radius: 10px;
+  padding: 4px 14px;
 }
 
-.voltar:hover { text-decoration: underline; }
+.voltar:hover { background: #fff; color: #000; }
 
 .cabecalho {
   text-align: center;
-  padding: 24px 0 8px;
-  border-bottom: 1px solid #e3e6ea;
-  margin-bottom: 24px;
+  padding: 32px 0 16px;
 }
 
-.icone { color: darkslategray; }
+.cabecalho h1 {
+  font-family: 'Inknut Antiqua', serif;
+  font-weight: 400;
+  font-size: 36px;
+  line-height: 1.4;
+  margin: 0 0 8px;
+}
 
-.cabecalho h1 { margin: 12px 0 4px; font-size: 2rem; }
-
-.subtitulo { color: #5b6573; margin: 0 0 16px; }
+.subtitulo { color: #cfcfcf; margin: 0 0 20px; font-size: 20px; }
 
 .stack {
   list-style: none;
   padding: 0;
-  margin: 0 0 16px;
+  margin: 0;
   display: flex;
   flex-wrap: wrap;
   justify-content: center;
@@ -41,39 +49,42 @@
 }
 
 .stack li {
-  background: rgb(247, 247, 247);
-  border: 1px solid darkslategray;
-  color: darkslategray;
-  border-radius: 999px;
-  padding: 3px 12px;
-  font-size: 0.85rem;
+  border: 1px solid #fff;
+  border-radius: 10px;
+  padding: 2px 12px;
+  font-size: 15px;
 }
 
-.secao { margin: 24px 0; }
+.resumo {
+  font-size: 20px;
+  line-height: 1.6;
+  border-top: 1px solid #3d3d3d;
+  padding-top: 28px;
+  margin-top: 28px;
+}
+
+.secao { margin: 36px 0; }
 
 .secao h2 {
-  font-size: 1.15rem;
-  color: darkslategray;
-  border-left: 4px solid darkslategray;
-  padding-left: 10px;
-  margin-bottom: 10px;
+  font-family: 'Inknut Antiqua', serif;
+  font-weight: 400;
+  font-size: 24px;
+  margin: 0 0 12px;
 }
-
-.resumo { font-size: 1.1rem; line-height: 1.6; }
 
 .secao p, .lista li { line-height: 1.6; }
 
-.lista { padding-left: 20px; }
-.lista li { margin-bottom: 6px; }
+.lista { padding-left: 22px; margin: 0; }
+.lista li { margin-bottom: 8px; }
 
 .figmaFrame {
   position: relative;
   width: 100%;
   aspect-ratio: 16 / 10;
-  border: 1px solid #e3e6ea;
-  border-radius: 12px;
+  border: 1px solid #fff;
+  border-radius: 10px;
   overflow: hidden;
-  background: #f5f5f5;
+  background: #1a1a1a;
 }
 
 .figmaFrame iframe {
@@ -86,56 +97,60 @@
 
 .linkFigma {
   display: inline-block;
-  margin-top: 8px;
-  color: darkslategray;
-  font-size: 0.9rem;
+  margin-top: 10px;
+  color: #fff;
+  font-size: 16px;
 }
 
 .galeria {
   display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(380px, 1fr));
-  gap: 16px;
+  grid-template-columns: repeat(auto-fit, minmax(400px, 1fr));
+  gap: 20px;
 }
 
 .galeria figure {
   margin: 0;
-  border: 1px solid #e3e6ea;
-  border-radius: 12px;
-  padding: 10px;
-  background: white;
+  border: 1px solid #fff;
+  border-radius: 10px;
+  padding: 12px;
+  background: #fff;
 }
 
 .galeria img { width: 100%; height: auto; display: block; border-radius: 6px; }
 
-.galeria figcaption { font-size: 0.85rem; color: #5b6573; margin-top: 6px; text-align: center; }
+.galeria figcaption { font-size: 15px; color: #333; margin-top: 8px; text-align: center; }
 
 .botao {
-  display: inline-flex;
-  align-items: center;
-  gap: 8px;
-  background: darkslategray;
-  color: white;
+  display: inline-block;
+  background: #3c803e;
+  color: #fff;
   text-decoration: none;
-  padding: 10px 18px;
-  border-radius: 8px;
-  font-weight: 600;
-  margin-right: 10px;
+  padding: 10px 20px;
+  border-radius: 10px;
+  margin-right: 12px;
 }
 
-.botao:hover { opacity: 0.9; }
+.botao:hover { background: #4a9a4d; }
 
-.nota { color: #5b6573; font-style: italic; }
+.nota { color: #cfcfcf; font-style: italic; }
 
 .rodape {
-  margin-top: 48px;
-  padding-top: 16px;
-  border-top: 1px solid #e3e6ea;
+  margin-top: 56px;
+  padding-top: 20px;
+  border-top: 1px solid #3d3d3d;
   text-align: right;
 }
 
-.rodape a { color: darkslategray; font-weight: 600; text-decoration: none; }
+.rodape a {
+  color: #fff;
+  font-family: 'Inknut Antiqua', serif;
+  font-size: 18px;
+  text-decoration: none;
+}
+
+.rodape a:hover { text-decoration: underline; }
 
 @media (max-width: 600px) {
   .galeria { grid-template-columns: 1fr; }
-  .cabecalho h1 { font-size: 1.5rem; }
+  .cabecalho h1 { font-size: 26px; }
 }

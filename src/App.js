@@ -1,13 +1,12 @@
 import React, { useEffect, useState } from 'react';
-import './App.module.css';
-import Navbar from './components/Navbar/Navbar';
-import Body from './components/Body/Body';
+import Header from './components/Header/Header';
+import Home from './components/Home/Home';
 import Footer from './components/Footer/Footer';
 import ProjetoPagina from './components/ProjetoPagina/ProjetoPagina';
 
 // Rotas por hash, compatíveis com o GitHub Pages:
 //   #/projeto/<slug>  -> página do projeto
-//   #sobre, #projetos -> seções da página inicial
+//   #home, #projects, #contact -> seções da página inicial
 function lerSlug() {
   const m = window.location.hash.match(/^#\/projeto\/([\w-]+)/);
   return m ? m[1] : null;
@@ -22,7 +21,7 @@ function App() {
     return () => window.removeEventListener('hashchange', aoMudar);
   }, []);
 
-  // Ao voltar de um projeto para uma seção (#projetos), rola até ela.
+  // Ao voltar de um projeto para uma seção (#projects), rola até ela.
   useEffect(() => {
     if (slug) return;
     document.title = 'Lucas Amaral · Python Backend & Data Engineer';
@@ -35,8 +34,8 @@ function App() {
 
   return (
     <div className="App">
-      <Navbar />
-      {slug ? <ProjetoPagina slug={slug} /> : <Body />}
+      <Header />
+      {slug ? <ProjetoPagina slug={slug} /> : <Home />}
       <Footer />
     </div>
   );

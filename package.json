@@ -4,6 +4,8 @@
   "homepage": "https://Lucas-Amaral-Santos.github.io/portfolio",
   "private": true,
   "dependencies": {
+    "@fontsource/imprima": "^5.3.0",
+    "@fontsource/inknut-antiqua": "^5.3.0",
     "@fortawesome/fontawesome": "^1.1.8",
     "@fortawesome/fontawesome-free-regular": "^5.0.13",
     "@fortawesome/fontawesome-free-solid": "^5.0.13",
