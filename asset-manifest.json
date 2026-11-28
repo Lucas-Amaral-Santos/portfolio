@@ -1,7 +1,7 @@
 {
   "files": {
-    "main.css": "/portfolio/static/css/main.aa04ec71.css",
-    "main.js": "/portfolio/static/js/main.ba3484e7.js",
+    "main.css": "/portfolio/static/css/main.caa3e45e.css",
+    "main.js": "/portfolio/static/js/main.7edabf2c.js",
     "static/media/foto.png": "/portfolio/static/media/foto.4d300b22aa58e820c479.png",
     "static/media/sgpg_diagrama.jpg": "/portfolio/static/media/sgpg_diagrama.5628f15fa36dba9003df.jpg",
     "static/media/bug_gameover.jpg": "/portfolio/static/media/bug_gameover.5fb5152126e39ece9913.jpg",
@@ -48,11 +48,11 @@
     "static/media/el-envelope.svg": "/portfolio/static/media/el-envelope.741e7781a0e00116ba2ead61781a8d00.svg",
     "static/media/vaadin-code.svg": "/portfolio/static/media/vaadin-code.1c690fbcac48221ab890e2cd65561cef.svg",
     "static/media/vaadin-cursor.svg": "/portfolio/static/media/vaadin-cursor.0e1438c85a6fb993a1e9a793a977d823.svg",
-    "main.aa04ec71.css.map": "/portfolio/static/css/main.aa04ec71.css.map",
-    "main.ba3484e7.js.map": "/portfolio/static/js/main.ba3484e7.js.map"
+    "main.caa3e45e.css.map": "/portfolio/static/css/main.caa3e45e.css.map",
+    "main.7edabf2c.js.map": "/portfolio/static/js/main.7edabf2c.js.map"
   },
   "entrypoints": [
-    "static/css/main.aa04ec71.css",
-    "static/js/main.ba3484e7.js"
+    "static/css/main.caa3e45e.css",
+    "static/js/main.7edabf2c.js"
   ]
 }
