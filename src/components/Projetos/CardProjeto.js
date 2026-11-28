@@ -3,20 +3,22 @@ import projetoStyle from './Projetos.module.css';
 import { FontAwesomeIcon } from '@fortawesome/react-fontawesome'
 
 
-class CardExperiencia extends React.Component {
+class CardProjeto extends React.Component {
 
     render() {
         return (
-            <div className={projetoStyle.card}>
-                <div className={projetoStyle.fotoDiv}>
-                    <FontAwesomeIcon icon={this.props.icon} className={projetoStyle.projetoIcon} size="10x" />
+            <a href={`#/projeto/${this.props.slug}`} className={projetoStyle.cardLink}>
+                <div className={projetoStyle.card}>
+                    <div className={projetoStyle.fotoDiv}>
+                        <FontAwesomeIcon icon={this.props.icon} className={projetoStyle.projetoIcon} size="6x" />
+                    </div>
+                    <div className={projetoStyle.textoCard}>
+                        <span>{this.props.projeto}</span>
+                    </div>
                 </div>
-                <div className={projetoStyle.textoCard}>
-                    <span>{this.props.projeto}</span>
-                </div>
-            </div>
+            </a>
         );
     }
 }
 
-export default CardExperiencia;
+export default CardProjeto;

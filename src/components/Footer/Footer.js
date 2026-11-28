@@ -7,7 +7,7 @@ class Footer extends React.Component {
     render () {
         return (
             <div className={styles.footer}>
-                <p>Este é o Footer</p>
+                <p>© 2026 Lucas Amaral · Feito em React · <a href="https://github.com/Lucas-Amaral-Santos/portfolio" style={{color: "inherit"}}>código-fonte</a></p>
             </div>
     )};
 }

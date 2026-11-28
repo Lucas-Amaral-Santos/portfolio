@@ -67,3 +67,44 @@
         height: 100%;
     }    
 } 
+.intro {
+    color: #c9d1d9;
+    margin: 0 0 16px;
+}
+
+.cardLink {
+    text-decoration: none;
+    color: inherit;
+    display: flex;
+    justify-content: center;
+    margin-bottom: 24px;
+}
+
+.cardLink .card {
+    transition: transform 0.15s ease, border-color 0.15s ease;
+    cursor: pointer;
+}
+
+.cardLink:hover .card {
+    transform: scale(1.04);
+    border-color: #5f9ea0;
+}
+
+.cardLink .textoCard span {
+    font-size: 1rem;
+    font-weight: 600;
+    color: darkslategray;
+}
+
+@media screen and (max-width: 900px) {
+    .card {
+        border: 6px solid darkslategray;
+        border-radius: 24px;
+        background-color: rgb(247, 247, 247);
+        padding: 24px 16px;
+        width: 100%;
+        max-width: 360px;
+    }
+    .fotoDiv { margin-bottom: 12px; }
+    .projetoIcon { color: darkslategrey; }
+}

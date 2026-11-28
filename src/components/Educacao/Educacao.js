@@ -22,7 +22,8 @@ class Educacao extends React.Component {
                         foto={fotoIFF} 
                         instituicao="Instituto Federal Fluminense - IFF" 
                         campus="Campus Cabo Frio"
-                        grau="Ensino Médio (2º Grau)"
+                        grau="Ensino Médio"
+                        curso="Ensino Médio"
                         inicio={2013}
                         fim={2016}
                     />
@@ -42,9 +43,18 @@ class Educacao extends React.Component {
                         instituicao="Universidade Federal Fluminense - UFF" 
                         campus="Praia Vermelha - Niterói"
                         grau="Pós Graduação (4º Grau)"
-                        curso="Mestrado em Computação"
-                        inicio={2018}
-                        fim={2022}
+                        curso="Mestrado em Ciência da Computação (bolsista CNPq)"
+                        inicio={2023}
+                        fim={2025}
+                    />
+
+                    <CardInstituicao 
+                        foto={fotoUFF} 
+                        instituicao="Universidade Federal Fluminense - UFF" 
+                        campus="Praia Vermelha - Niterói"
+                        curso="Doutorado em Ciência da Computação"
+                        inicio={2026}
+                        fim="atual"
                     />
 
                 </div>
