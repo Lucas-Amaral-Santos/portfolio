@@ -1,13 +1,16 @@
 {
   "files": {
-    "main.css": "/portfolio/static/css/main.5e737ed8.css",
-    "main.js": "/portfolio/static/js/main.267980f4.js",
+    "main.css": "/portfolio/static/css/main.13ed3dcd.css",
+    "main.js": "/portfolio/static/js/main.a1fb2e94.js",
     "static/media/foto.png": "/portfolio/static/media/foto.4d300b22aa58e820c479.png",
     "static/media/sgpg_diagrama.jpg": "/portfolio/static/media/sgpg_diagrama.5628f15fa36dba9003df.jpg",
+    "static/media/bug_gameover.jpg": "/portfolio/static/media/bug_gameover.5fb5152126e39ece9913.jpg",
     "static/media/inknut-antiqua-devanagari-700-normal.woff2": "/portfolio/static/media/inknut-antiqua-devanagari-700-normal.2c55cd64e9c747c9a6cd.woff2",
     "static/media/inknut-antiqua-devanagari-400-normal.woff2": "/portfolio/static/media/inknut-antiqua-devanagari-400-normal.adfc14ea4f50330d1555.woff2",
+    "static/media/bug_sysadm.png": "/portfolio/static/media/bug_sysadm.00c63d9bc65d0fdaafe6.png",
     "static/media/inknut-antiqua-devanagari-700-normal.woff": "/portfolio/static/media/inknut-antiqua-devanagari-700-normal.52097a0495bcf9dfc1f4.woff",
     "static/media/inknut-antiqua-devanagari-400-normal.woff": "/portfolio/static/media/inknut-antiqua-devanagari-400-normal.f3af8e18d8693b96c379.woff",
+    "static/media/bug_cenario.jpg": "/portfolio/static/media/bug_cenario.d86725d34851c22b506f.jpg",
     "static/media/hhl_trotter_strang.png": "/portfolio/static/media/hhl_trotter_strang.c466ea3a2b22f26dc9f6.png",
     "static/media/ruido_r2.png": "/portfolio/static/media/ruido_r2.3f6a5c5cdee647c6c823.png",
     "static/media/hhl_fidelity.png": "/portfolio/static/media/hhl_fidelity.00bddebda5b6ffd3420b.png",
@@ -17,6 +20,7 @@
     "static/media/inknut-antiqua-latin-700-normal.woff": "/portfolio/static/media/inknut-antiqua-latin-700-normal.ed0e9081a33f8e180b16.woff",
     "static/media/inknut-antiqua-latin-400-normal.woff": "/portfolio/static/media/inknut-antiqua-latin-400-normal.7058d06d15ee364ddb3f.woff",
     "static/media/imprima-latin-400-normal.woff2": "/portfolio/static/media/imprima-latin-400-normal.6f59de9a8b383962e770.woff2",
+    "static/media/bug_bug.png": "/portfolio/static/media/bug_bug.334da0a872732ec30f04.png",
     "static/media/imprima-latin-400-normal.woff": "/portfolio/static/media/imprima-latin-400-normal.c1e3b5c2f8d2a000c681.woff",
     "static/media/inknut-antiqua-latin-ext-700-normal.woff2": "/portfolio/static/media/inknut-antiqua-latin-ext-700-normal.e4de3fbbdf598ba3021f.woff2",
     "static/media/inknut-antiqua-latin-ext-400-normal.woff2": "/portfolio/static/media/inknut-antiqua-latin-ext-400-normal.f612535427cdf53c42cc.woff2",
@@ -30,6 +34,8 @@
     "static/media/logos-react.svg": "/portfolio/static/media/logos-react.1d12afcc3b19626a677c754d1d519598.svg",
     "static/media/logos-php.svg": "/portfolio/static/media/logos-php.ceaae545c3e332005de08bf5de824de0.svg",
     "static/media/logos-laravel.svg": "/portfolio/static/media/logos-laravel.752a9fa1b7a4d1420f80085b32a2ef41.svg",
+    "static/media/logos-java.svg": "/portfolio/static/media/logos-java.7797b6af740e0756f1ab7ad7a23f0fed.svg",
+    "static/media/logos-c.svg": "/portfolio/static/media/logos-c.763a7d1e9481d7431e3c7b90d9944057.svg",
     "static/media/logos-python.svg": "/portfolio/static/media/logos-python.97bfb1e6fb0cb4ba191b34b4724bf5f7.svg",
     "static/media/logos-angular-icon.svg": "/portfolio/static/media/logos-angular-icon.63d4686b77d4d795b2d4dc35c9451e2a.svg",
     "static/media/logos-javascript.svg": "/portfolio/static/media/logos-javascript.bb69631d9f6dea8152b7643b9fe37670.svg",
@@ -37,15 +43,16 @@
     "static/media/logos-django-icon.svg": "/portfolio/static/media/logos-django-icon.ea2b647795bca963f4ea4e65eb97270f.svg",
     "static/media/vaadin-curly-brackets.svg": "/portfolio/static/media/vaadin-curly-brackets.9e2095f7d3ca7d49affee358ba9f5f49.svg",
     "static/media/logos-mongodb-icon.svg": "/portfolio/static/media/logos-mongodb-icon.de925b9e97bf6be473f84d6fd4677fe4.svg",
+    "static/media/games.svg": "/portfolio/static/media/games.3cd31783285e4d5ff99da3dfdede716d.svg",
     "static/media/vaadin-phone.svg": "/portfolio/static/media/vaadin-phone.c2651d5ef29165a15c7e7359a8bef4a3.svg",
     "static/media/el-envelope.svg": "/portfolio/static/media/el-envelope.741e7781a0e00116ba2ead61781a8d00.svg",
     "static/media/vaadin-code.svg": "/portfolio/static/media/vaadin-code.1c690fbcac48221ab890e2cd65561cef.svg",
     "static/media/vaadin-cursor.svg": "/portfolio/static/media/vaadin-cursor.0e1438c85a6fb993a1e9a793a977d823.svg",
-    "main.5e737ed8.css.map": "/portfolio/static/css/main.5e737ed8.css.map",
-    "main.267980f4.js.map": "/portfolio/static/js/main.267980f4.js.map"
+    "main.13ed3dcd.css.map": "/portfolio/static/css/main.13ed3dcd.css.map",
+    "main.a1fb2e94.js.map": "/portfolio/static/js/main.a1fb2e94.js.map"
   },
   "entrypoints": [
-    "static/css/main.5e737ed8.css",
-    "static/js/main.267980f4.js"
+    "static/css/main.13ed3dcd.css",
+    "static/js/main.a1fb2e94.js"
   ]
 }
