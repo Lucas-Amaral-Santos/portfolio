@@ -545,3 +545,16 @@ a.boxItem:hover span { text-decoration: underline; }
   .welcome h1 { font-size: 28px; }
   .bio { font-size: 18px; }
 }
+
+.tlHead h4 a {
+  color: inherit;
+  text-decoration: underline;
+  text-decoration-color: #9fd3a1;
+  text-decoration-thickness: 1px;
+  text-underline-offset: 2px;
+}
+
+.tlHead h4 a:hover,
+.tlHead h4 a:focus {
+  color: #9fd3a1;
+}

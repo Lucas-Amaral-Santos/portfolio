@@ -56,6 +56,32 @@ const EDUCATION = [
     what: 'Capstone: electronic medical-record system for AFR (Django, PostgreSQL).' },
 ];
 
+const DOI = (id) => `https://doi.org/10.29327/9786527230427-1.${id}`;
+
+const PUBLICATIONS = [
+  { title: 'A Cost Model for Noisy Quantum Hardware', venue: 'CBCTQ 2026 Proceedings · full paper (co-author)', when: '2026', link: DOI(1532983) },
+  { title: 'Middleware Architecture for Hybrid Quantum-Classical Computing', venue: 'CBCTQ 2026 Proceedings · full paper (co-author)', when: '2026', link: DOI(1535038) },
+  { title: 'Optimizing Data Placement for Quantum Hybrid Workflows', venue: 'CBCTQ 2026 Proceedings · full paper (co-author)', when: '2026', link: DOI(1533318) },
+  { title: 'Explicit Sparse Hamiltonian Simulation as a Subroutine for HHL', venue: 'Springer Nature journal · under review', when: '2026' },
+  { title: 'Towards a More Feasible Quantum Speedup for Solving Linear Systems Problems with Quantum Simulation', venue: 'SBPO — Brazilian Symposium on Operations Research', when: '2025' },
+];
+
+function Publications({ items }) {
+  return (
+    <ol className={s.tl}>
+      {items.map((p) => (
+        <li key={p.title}>
+          <div className={s.tlHead}>
+            <h4>{p.link ? <a href={p.link} target="_blank" rel="noreferrer">{p.title}</a> : p.title}</h4>
+            <span className={s.tlWhen}>{p.when}</span>
+          </div>
+          <p className={s.tlOrg}>{p.venue}</p>
+        </li>
+      ))}
+    </ol>
+  );
+}
+
 function Timeline({ items }) {
   return (
     <ol className={s.tl}>
@@ -219,6 +245,8 @@ function Home() {
             <div>
               <h3 className={s.expTitle}>Education</h3>
               <Timeline items={EDUCATION} />
+              <h3 className={s.expTitle}>Publications</h3>
+              <Publications items={PUBLICATIONS} />
             </div>
           </div>
           <div className={s.cvWrap}>
@@ -238,7 +266,7 @@ function Home() {
             <h2 className={s.contactTitle}>Hey there...<br />Get in touch!</h2>
             <ContactForm />
             <p className={s.altLinks}>
-              <a href={`mailto:${EMAIL}`}>{EMAIL}</a> · <a href="https://www.linkedin.com/in/lucas-amaral-076375164" target="_blank" rel="noreferrer">LinkedIn</a> · <a href="https://github.com/Lucas-Amaral-Santos" target="_blank" rel="noreferrer">GitHub</a> · <a href={`${process.env.PUBLIC_URL}/Lucas_Amaral_CV_EN.pdf`} target="_blank" rel="noreferrer">CV (PDF)</a>
+              <a href={`mailto:${EMAIL}`}>{EMAIL}</a> · <a href="https://www.linkedin.com/in/lucas-amaral-santos" target="_blank" rel="noreferrer">LinkedIn</a> · <a href="https://github.com/Lucas-Amaral-Santos" target="_blank" rel="noreferrer">GitHub</a> · <a href={`${process.env.PUBLIC_URL}/Lucas_Amaral_CV_EN.pdf`} target="_blank" rel="noreferrer">CV (PDF)</a>
             </p>
           </div>
         </section>
